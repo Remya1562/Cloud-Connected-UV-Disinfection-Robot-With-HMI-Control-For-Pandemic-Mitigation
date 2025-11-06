@@ -1,4 +1,4 @@
-# 🌐 Cloud-Connected UV Disinfection Robot with HMI Control
+#  Cloud-Connected UV Disinfection Robot with HMI Control
 
 An **IoT-enabled UV disinfection robot** developed to automate surface sterilization in healthcare environments.  
 Built on **ESP32** with **Firebase Cloud** integration, it enables **real-time environmental monitoring**, **UV-C disinfection**, and **remote control** via a web-based HMI.
@@ -23,7 +23,7 @@ Built on **ESP32** with **Firebase Cloud** integration, it enables **real-time e
 
 ---
 
-## ⚡ System Overview
+##  System Overview
 
 - Sensors collect real-time environmental data  
 - ESP32 processes and uploads data to Firebase  
@@ -39,17 +39,17 @@ Built on **ESP32** with **Firebase Cloud** integration, it enables **real-time e
 
 ---
 
-## 👩‍💻 Contributors
+##  Contributors
 
 **Remya P.**, **Albert Thomas Abraham**, **Anli Joy**, **Pranav Prasad**  
 **Guide:** *Dr. Sindhu S.*  
 
 ---
 
-## 📄 License
+##  License
 
 Licensed under the **MIT License** — free for educational and research use.
 
 ---
 
-⭐ *Developed as part of B.Tech Final Year Project — APJ Abdul Kalam Technological University (2025)*  
+*Developed as part of B.Tech Final Year Project — APJ Abdul Kalam Technological University (2025)*  
